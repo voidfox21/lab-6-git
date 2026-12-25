@@ -1,1 +1,5 @@
-print("Hello!")
+
+def greet(name):
+    print("Привет,", name)
+
+greet("Студент")
